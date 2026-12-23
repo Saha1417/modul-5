@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>navbar</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    nav{
+        height: 60px;
+        width: 100%;
+        font-size: 20px;
+        background: rgb(77, 77, 211);
+    }
+    nav ul{
+        list-style: none;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        color: white;
+        font-weight: bold;
+        
+    }
+    nav ul li{
+        margin-top: 1%;
+    }
+    nav ul li a{
+        text-decoration: none;
+        color: inherit;
+    }
+    .on{
+        display:none;
+    }
+    .menu:hover .on{
+        display: block;
+    }
+    .on{
+        position: absolute;
+        height: 280px;
+        width: 20%;
+        margin-top: 0%;
+        background: rgb(7, 7, 107);
+        line-height: 50px;
+        border-bottom-left-radius: 18px;
+        border-bottom-right-radius: 18px;
+    }
+    .on li{
+        margin-left: 10%;
+    }
+    .next-menu{
+        color: white;
+        display: none;
+        padding: 2%;
+    }
+    .test:hover .next-menu{
+        display: block;
+    }
+</style>
+<body>
+    <div class="main"> 
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li class="menu">
+                    <a href="#Services">
+                        Services <i class="bi bi-chevron-down"></i>
+                    </a>
+                    <ul class="on">
+                        <li>Web Design</li>
+                        <li>Web Development</li>
+                        <li>SEO</li>
+
+                        <li class="test">
+                            Test <i class="bi bi-chevron-down"></i>
+                            <ul class="next-menu">
+                                <li>Nested sub menu item</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li><a href="saha.html">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</body>
+</html>
